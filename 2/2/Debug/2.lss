@@ -1,0 +1,488 @@
+
+2.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000002  00800100  000002ec  00000380  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         000002ec  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .bss          00000006  00800102  00800102  00000382  2**0
+                  ALLOC
+  3 .comment      00000030  00000000  00000000  00000382  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  000003b4  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 000000a0  00000000  00000000  000003f4  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   00000eeb  00000000  00000000  00000494  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 00000bed  00000000  00000000  0000137f  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   000006e9  00000000  00000000  00001f6c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  00000108  00000000  00000000  00002658  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    000005f0  00000000  00000000  00002760  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    000002de  00000000  00000000  00002d50  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000070  00000000  00000000  0000302e  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	0c 94 5a 00 	jmp	0xb4	; 0xb4 <__ctors_end>
+   4:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+   8:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+   c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  10:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  14:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  18:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  1c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  20:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  24:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  28:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  2c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  30:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  34:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  38:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  3c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  40:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  44:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  48:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  4c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  50:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  54:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  58:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  5c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  60:	0c 94 2c 01 	jmp	0x258	; 0x258 <__vector_24>
+  64:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  68:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  6c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  70:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  74:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  78:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  7c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  80:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  84:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  88:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  8c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  90:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  94:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  98:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  9c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  a0:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  a4:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  a8:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  ac:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  b0:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+
+000000b4 <__ctors_end>:
+  b4:	11 24       	eor	r1, r1
+  b6:	1f be       	out	0x3f, r1	; 63
+  b8:	cf ef       	ldi	r28, 0xFF	; 255
+  ba:	d8 e0       	ldi	r29, 0x08	; 8
+  bc:	de bf       	out	0x3e, r29	; 62
+  be:	cd bf       	out	0x3d, r28	; 61
+
+000000c0 <__do_copy_data>:
+  c0:	11 e0       	ldi	r17, 0x01	; 1
+  c2:	a0 e0       	ldi	r26, 0x00	; 0
+  c4:	b1 e0       	ldi	r27, 0x01	; 1
+  c6:	ec ee       	ldi	r30, 0xEC	; 236
+  c8:	f2 e0       	ldi	r31, 0x02	; 2
+  ca:	02 c0       	rjmp	.+4      	; 0xd0 <__do_copy_data+0x10>
+  cc:	05 90       	lpm	r0, Z+
+  ce:	0d 92       	st	X+, r0
+  d0:	a2 30       	cpi	r26, 0x02	; 2
+  d2:	b1 07       	cpc	r27, r17
+  d4:	d9 f7       	brne	.-10     	; 0xcc <__do_copy_data+0xc>
+
+000000d6 <__do_clear_bss>:
+  d6:	21 e0       	ldi	r18, 0x01	; 1
+  d8:	a2 e0       	ldi	r26, 0x02	; 2
+  da:	b1 e0       	ldi	r27, 0x01	; 1
+  dc:	01 c0       	rjmp	.+2      	; 0xe0 <.do_clear_bss_start>
+
+000000de <.do_clear_bss_loop>:
+  de:	1d 92       	st	X+, r1
+
+000000e0 <.do_clear_bss_start>:
+  e0:	a8 30       	cpi	r26, 0x08	; 8
+  e2:	b2 07       	cpc	r27, r18
+  e4:	e1 f7       	brne	.-8      	; 0xde <.do_clear_bss_loop>
+  e6:	0e 94 79 00 	call	0xf2	; 0xf2 <main>
+  ea:	0c 94 74 01 	jmp	0x2e8	; 0x2e8 <_exit>
+
+000000ee <__bad_interrupt>:
+  ee:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+000000f2 <main>:
+
+#define MY_ADDR  0x20   /* Debe coincidir con SLAVE_ADDR del master */
+
+int main(void)
+{
+	TCS3200_Init();
+  f2:	0e 94 c7 00 	call	0x18e	; 0x18e <TCS3200_Init>
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+  f6:	2f ef       	ldi	r18, 0xFF	; 255
+  f8:	87 ea       	ldi	r24, 0xA7	; 167
+  fa:	91 e6       	ldi	r25, 0x61	; 97
+  fc:	21 50       	subi	r18, 0x01	; 1
+  fe:	80 40       	sbci	r24, 0x00	; 0
+ 100:	90 40       	sbci	r25, 0x00	; 0
+ 102:	e1 f7       	brne	.-8      	; 0xfc <main+0xa>
+ 104:	00 c0       	rjmp	.+0      	; 0x106 <main+0x14>
+ 106:	00 00       	nop
+
+	// Calibracion de ambiente: el sensor debe quedar SIN objeto en frente
+	// durante el arranque (dale ~2s de margen antes de poner algo).
+	_delay_ms(2000);
+	TCS3200_Calibrar();
+ 108:	0e 94 e2 00 	call	0x1c4	; 0x1c4 <TCS3200_Calibrar>
+
+	TWI0_SlaveInit(MY_ADDR);
+ 10c:	80 e2       	ldi	r24, 0x20	; 32
+ 10e:	0e 94 24 01 	call	0x248	; 0x248 <TWI0_SlaveInit>
+
+	while (1)
+	{
+		uint8_t color = TCS3200_DetectarColor();
+ 112:	0e 94 ef 00 	call	0x1de	; 0x1de <TCS3200_DetectarColor>
+		dato_a_enviar = color; // el master lo lee por I2C cuando hace SLA+R
+ 116:	80 93 00 01 	sts	0x0100, r24	; 0x800100 <__DATA_REGION_ORIGIN__>
+ 11a:	2f ef       	ldi	r18, 0xFF	; 255
+ 11c:	83 ec       	ldi	r24, 0xC3	; 195
+ 11e:	99 e0       	ldi	r25, 0x09	; 9
+ 120:	21 50       	subi	r18, 0x01	; 1
+ 122:	80 40       	sbci	r24, 0x00	; 0
+ 124:	90 40       	sbci	r25, 0x00	; 0
+ 126:	e1 f7       	brne	.-8      	; 0x120 <main+0x2e>
+ 128:	00 c0       	rjmp	.+0      	; 0x12a <main+0x38>
+ 12a:	00 00       	nop
+ 12c:	f2 cf       	rjmp	.-28     	; 0x112 <main+0x20>
+
+0000012e <TCS3200_ContarPulsos>:
+
+uint16_t TCS3200_ReadVerde(void)
+{
+    TCS3200_SeleccionarFiltro(1, 1); // S2=1,S3=1 -> Verde (no usado en la deteccion actual)
+    return TCS3200_ContarPulsos();
+}
+ 12e:	e1 e8       	ldi	r30, 0x81	; 129
+ 130:	f0 e0       	ldi	r31, 0x00	; 0
+ 132:	10 82       	st	Z, r1
+ 134:	a4 e8       	ldi	r26, 0x84	; 132
+ 136:	b0 e0       	ldi	r27, 0x00	; 0
+ 138:	11 96       	adiw	r26, 0x01	; 1
+ 13a:	1c 92       	st	X, r1
+ 13c:	1e 92       	st	-X, r1
+ 13e:	87 e0       	ldi	r24, 0x07	; 7
+ 140:	80 83       	st	Z, r24
+ 142:	2f ef       	ldi	r18, 0xFF	; 255
+ 144:	87 ee       	ldi	r24, 0xE7	; 231
+ 146:	93 e0       	ldi	r25, 0x03	; 3
+ 148:	21 50       	subi	r18, 0x01	; 1
+ 14a:	80 40       	sbci	r24, 0x00	; 0
+ 14c:	90 40       	sbci	r25, 0x00	; 0
+ 14e:	e1 f7       	brne	.-8      	; 0x148 <TCS3200_ContarPulsos+0x1a>
+ 150:	00 c0       	rjmp	.+0      	; 0x152 <TCS3200_ContarPulsos+0x24>
+ 152:	00 00       	nop
+ 154:	10 82       	st	Z, r1
+ 156:	8d 91       	ld	r24, X+
+ 158:	9c 91       	ld	r25, X
+ 15a:	08 95       	ret
+
+0000015c <TCS3200_SeleccionarFiltro>:
+ 15c:	88 23       	and	r24, r24
+ 15e:	21 f0       	breq	.+8      	; 0x168 <TCS3200_SeleccionarFiltro+0xc>
+ 160:	8b b1       	in	r24, 0x0b	; 11
+ 162:	80 61       	ori	r24, 0x10	; 16
+ 164:	8b b9       	out	0x0b, r24	; 11
+ 166:	03 c0       	rjmp	.+6      	; 0x16e <TCS3200_SeleccionarFiltro+0x12>
+ 168:	8b b1       	in	r24, 0x0b	; 11
+ 16a:	8f 7e       	andi	r24, 0xEF	; 239
+ 16c:	8b b9       	out	0x0b, r24	; 11
+ 16e:	66 23       	and	r22, r22
+ 170:	21 f0       	breq	.+8      	; 0x17a <TCS3200_SeleccionarFiltro+0x1e>
+ 172:	8b b1       	in	r24, 0x0b	; 11
+ 174:	80 64       	ori	r24, 0x40	; 64
+ 176:	8b b9       	out	0x0b, r24	; 11
+ 178:	03 c0       	rjmp	.+6      	; 0x180 <TCS3200_SeleccionarFiltro+0x24>
+ 17a:	8b b1       	in	r24, 0x0b	; 11
+ 17c:	8f 7b       	andi	r24, 0xBF	; 191
+ 17e:	8b b9       	out	0x0b, r24	; 11
+ 180:	8f e3       	ldi	r24, 0x3F	; 63
+ 182:	9c e9       	ldi	r25, 0x9C	; 156
+ 184:	01 97       	sbiw	r24, 0x01	; 1
+ 186:	f1 f7       	brne	.-4      	; 0x184 <TCS3200_SeleccionarFiltro+0x28>
+ 188:	00 c0       	rjmp	.+0      	; 0x18a <TCS3200_SeleccionarFiltro+0x2e>
+ 18a:	00 00       	nop
+ 18c:	08 95       	ret
+
+0000018e <TCS3200_Init>:
+ 18e:	8a b1       	in	r24, 0x0a	; 10
+ 190:	8c 65       	ori	r24, 0x5C	; 92
+ 192:	8a b9       	out	0x0a, r24	; 10
+ 194:	8a b1       	in	r24, 0x0a	; 10
+ 196:	8f 7d       	andi	r24, 0xDF	; 223
+ 198:	8a b9       	out	0x0a, r24	; 10
+ 19a:	8b b1       	in	r24, 0x0b	; 11
+ 19c:	84 60       	ori	r24, 0x04	; 4
+ 19e:	8b b9       	out	0x0b, r24	; 11
+ 1a0:	8b b1       	in	r24, 0x0b	; 11
+ 1a2:	87 7f       	andi	r24, 0xF7	; 247
+ 1a4:	8b b9       	out	0x0b, r24	; 11
+ 1a6:	08 95       	ret
+
+000001a8 <TCS3200_ReadRojo>:
+ 1a8:	60 e0       	ldi	r22, 0x00	; 0
+ 1aa:	80 e0       	ldi	r24, 0x00	; 0
+ 1ac:	0e 94 ae 00 	call	0x15c	; 0x15c <TCS3200_SeleccionarFiltro>
+ 1b0:	0e 94 97 00 	call	0x12e	; 0x12e <TCS3200_ContarPulsos>
+ 1b4:	08 95       	ret
+
+000001b6 <TCS3200_ReadAzul>:
+
+uint16_t TCS3200_ReadAzul(void)
+{
+    TCS3200_SeleccionarFiltro(0, 1); // S2=0,S3=1 -> Azul
+ 1b6:	61 e0       	ldi	r22, 0x01	; 1
+ 1b8:	80 e0       	ldi	r24, 0x00	; 0
+ 1ba:	0e 94 ae 00 	call	0x15c	; 0x15c <TCS3200_SeleccionarFiltro>
+    return TCS3200_ContarPulsos();
+ 1be:	0e 94 97 00 	call	0x12e	; 0x12e <TCS3200_ContarPulsos>
+}
+ 1c2:	08 95       	ret
+
+000001c4 <TCS3200_Calibrar>:
+
+void TCS3200_Calibrar(void)
+{
+    // IMPORTANTE: llamar con el sensor sin ningun objeto en frente.
+    offset_rojo = TCS3200_ReadRojo();
+ 1c4:	0e 94 d4 00 	call	0x1a8	; 0x1a8 <TCS3200_ReadRojo>
+ 1c8:	90 93 05 01 	sts	0x0105, r25	; 0x800105 <offset_rojo+0x1>
+ 1cc:	80 93 04 01 	sts	0x0104, r24	; 0x800104 <offset_rojo>
+    offset_azul = TCS3200_ReadAzul();
+ 1d0:	0e 94 db 00 	call	0x1b6	; 0x1b6 <TCS3200_ReadAzul>
+ 1d4:	90 93 03 01 	sts	0x0103, r25	; 0x800103 <__data_end+0x1>
+ 1d8:	80 93 02 01 	sts	0x0102, r24	; 0x800102 <__data_end>
+ 1dc:	08 95       	ret
+
+000001de <TCS3200_DetectarColor>:
+}
+
+uint8_t TCS3200_DetectarColor(void)
+{
+ 1de:	cf 93       	push	r28
+ 1e0:	df 93       	push	r29
+    uint16_t rojo_bruto = TCS3200_ReadRojo();
+ 1e2:	0e 94 d4 00 	call	0x1a8	; 0x1a8 <TCS3200_ReadRojo>
+ 1e6:	ec 01       	movw	r28, r24
+    uint16_t azul_bruto = TCS3200_ReadAzul();
+ 1e8:	0e 94 db 00 	call	0x1b6	; 0x1b6 <TCS3200_ReadAzul>
+
+    // Restar el offset de ambiente medido en la calibracion
+    int16_t rojo = (int16_t)rojo_bruto - (int16_t)offset_rojo;
+ 1ec:	20 91 04 01 	lds	r18, 0x0104	; 0x800104 <offset_rojo>
+ 1f0:	30 91 05 01 	lds	r19, 0x0105	; 0x800105 <offset_rojo+0x1>
+ 1f4:	ae 01       	movw	r20, r28
+ 1f6:	42 1b       	sub	r20, r18
+ 1f8:	53 0b       	sbc	r21, r19
+ 1fa:	9a 01       	movw	r18, r20
+    int16_t azul = (int16_t)azul_bruto - (int16_t)offset_azul;
+ 1fc:	40 91 02 01 	lds	r20, 0x0102	; 0x800102 <__data_end>
+ 200:	50 91 03 01 	lds	r21, 0x0103	; 0x800103 <__data_end+0x1>
+ 204:	84 1b       	sub	r24, r20
+ 206:	95 0b       	sbc	r25, r21
+    if (rojo < 0) rojo = 0;
+ 208:	33 23       	and	r19, r19
+ 20a:	14 f4       	brge	.+4      	; 0x210 <TCS3200_DetectarColor+0x32>
+ 20c:	20 e0       	ldi	r18, 0x00	; 0
+ 20e:	30 e0       	ldi	r19, 0x00	; 0
+    if (azul < 0) azul = 0;
+ 210:	99 23       	and	r25, r25
+ 212:	14 f4       	brge	.+4      	; 0x218 <TCS3200_DetectarColor+0x3a>
+ 214:	80 e0       	ldi	r24, 0x00	; 0
+ 216:	90 e0       	ldi	r25, 0x00	; 0
+
+    // Sin suficiente senal en ninguno de los dos canales -> no hay objeto
+    if (rojo < UMBRAL_MINIMO && azul < UMBRAL_MINIMO)
+ 218:	26 34       	cpi	r18, 0x46	; 70
+ 21a:	31 05       	cpc	r19, r1
+ 21c:	1c f4       	brge	.+6      	; 0x224 <TCS3200_DetectarColor+0x46>
+ 21e:	86 34       	cpi	r24, 0x46	; 70
+ 220:	91 05       	cpc	r25, r1
+ 222:	54 f0       	brlt	.+20     	; 0x238 <TCS3200_DetectarColor+0x5a>
+        return COLOR_DESCONOCIDO;
+
+    int16_t diferencia = rojo - azul;
+ 224:	28 1b       	sub	r18, r24
+ 226:	39 0b       	sbc	r19, r25
+
+    if (diferencia > HISTERESIS)
+ 228:	2f 31       	cpi	r18, 0x1F	; 31
+ 22a:	31 05       	cpc	r19, r1
+ 22c:	3c f4       	brge	.+14     	; 0x23c <TCS3200_DetectarColor+0x5e>
+        return COLOR_ROJO;
+    else if (diferencia < -HISTERESIS)
+ 22e:	22 3e       	cpi	r18, 0xE2	; 226
+ 230:	3f 4f       	sbci	r19, 0xFF	; 255
+ 232:	34 f4       	brge	.+12     	; 0x240 <TCS3200_DetectarColor+0x62>
+        return COLOR_AZUL;
+ 234:	83 e0       	ldi	r24, 0x03	; 3
+ 236:	05 c0       	rjmp	.+10     	; 0x242 <TCS3200_DetectarColor+0x64>
+    if (rojo < 0) rojo = 0;
+    if (azul < 0) azul = 0;
+
+    // Sin suficiente senal en ninguno de los dos canales -> no hay objeto
+    if (rojo < UMBRAL_MINIMO && azul < UMBRAL_MINIMO)
+        return COLOR_DESCONOCIDO;
+ 238:	80 e0       	ldi	r24, 0x00	; 0
+ 23a:	03 c0       	rjmp	.+6      	; 0x242 <TCS3200_DetectarColor+0x64>
+
+    int16_t diferencia = rojo - azul;
+
+    if (diferencia > HISTERESIS)
+        return COLOR_ROJO;
+ 23c:	81 e0       	ldi	r24, 0x01	; 1
+ 23e:	01 c0       	rjmp	.+2      	; 0x242 <TCS3200_DetectarColor+0x64>
+    else if (diferencia < -HISTERESIS)
+        return COLOR_AZUL;
+    else
+        return COLOR_DESCONOCIDO;
+ 240:	80 e0       	ldi	r24, 0x00	; 0
+ 242:	df 91       	pop	r29
+ 244:	cf 91       	pop	r28
+ 246:	08 95       	ret
+
+00000248 <TWI0_SlaveInit>:
+volatile uint8_t dato_a_enviar  = 0x55;
+volatile uint8_t nuevo_dato_flag = 0;
+
+void TWI0_SlaveInit(uint8_t direccion)
+{
+    TWAR0 = (direccion << 1); // bit0 = respuesta a general call (0 = no)
+ 248:	88 0f       	add	r24, r24
+ 24a:	80 93 ba 00 	sts	0x00BA, r24	; 0x8000ba <__TEXT_REGION_LENGTH__+0x7f80ba>
+    TWCR0 = (1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 24e:	85 e4       	ldi	r24, 0x45	; 69
+ 250:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+    sei();
+ 254:	78 94       	sei
+ 256:	08 95       	ret
+
+00000258 <__vector_24>:
+}
+
+ISR(TWI0_vect)
+{
+ 258:	1f 92       	push	r1
+ 25a:	0f 92       	push	r0
+ 25c:	0f b6       	in	r0, 0x3f	; 63
+ 25e:	0f 92       	push	r0
+ 260:	11 24       	eor	r1, r1
+ 262:	8f 93       	push	r24
+    uint8_t estado = TWSR0 & TWS_MASK;
+ 264:	80 91 b9 00 	lds	r24, 0x00B9	; 0x8000b9 <__TEXT_REGION_LENGTH__+0x7f80b9>
+ 268:	88 7f       	andi	r24, 0xF8	; 248
+
+    switch (estado)
+ 26a:	80 3a       	cpi	r24, 0xA0	; 160
+ 26c:	e1 f0       	breq	.+56     	; 0x2a6 <__vector_24+0x4e>
+ 26e:	28 f4       	brcc	.+10     	; 0x27a <__vector_24+0x22>
+ 270:	80 36       	cpi	r24, 0x60	; 96
+ 272:	51 f0       	breq	.+20     	; 0x288 <__vector_24+0x30>
+ 274:	80 38       	cpi	r24, 0x80	; 128
+ 276:	61 f0       	breq	.+24     	; 0x290 <__vector_24+0x38>
+ 278:	2e c0       	rjmp	.+92     	; 0x2d6 <__vector_24+0x7e>
+ 27a:	88 3b       	cpi	r24, 0xB8	; 184
+ 27c:	01 f1       	breq	.+64     	; 0x2be <__vector_24+0x66>
+ 27e:	80 3c       	cpi	r24, 0xC0	; 192
+ 280:	31 f1       	breq	.+76     	; 0x2ce <__vector_24+0x76>
+ 282:	88 3a       	cpi	r24, 0xA8	; 168
+ 284:	41 f5       	brne	.+80     	; 0x2d6 <__vector_24+0x7e>
+ 286:	13 c0       	rjmp	.+38     	; 0x2ae <__vector_24+0x56>
+    {
+        case TW_SR_SLA_ACK:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 288:	85 ec       	ldi	r24, 0xC5	; 197
+ 28a:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 28e:	26 c0       	rjmp	.+76     	; 0x2dc <__vector_24+0x84>
+
+        case TW_SR_DATA_ACK:
+            dato_recibido = TWDR0;
+ 290:	80 91 bb 00 	lds	r24, 0x00BB	; 0x8000bb <__TEXT_REGION_LENGTH__+0x7f80bb>
+ 294:	80 93 07 01 	sts	0x0107, r24	; 0x800107 <dato_recibido>
+            nuevo_dato_flag = 1;
+ 298:	81 e0       	ldi	r24, 0x01	; 1
+ 29a:	80 93 06 01 	sts	0x0106, r24	; 0x800106 <nuevo_dato_flag>
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 29e:	85 ec       	ldi	r24, 0xC5	; 197
+ 2a0:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 2a4:	1b c0       	rjmp	.+54     	; 0x2dc <__vector_24+0x84>
+
+        case TW_SR_STOP:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 2a6:	85 ec       	ldi	r24, 0xC5	; 197
+ 2a8:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 2ac:	17 c0       	rjmp	.+46     	; 0x2dc <__vector_24+0x84>
+
+        case TW_ST_SLA_ACK:
+            TWDR0 = dato_a_enviar;
+ 2ae:	80 91 00 01 	lds	r24, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
+ 2b2:	80 93 bb 00 	sts	0x00BB, r24	; 0x8000bb <__TEXT_REGION_LENGTH__+0x7f80bb>
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 2b6:	85 ec       	ldi	r24, 0xC5	; 197
+ 2b8:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 2bc:	0f c0       	rjmp	.+30     	; 0x2dc <__vector_24+0x84>
+
+        case TW_ST_DATA_ACK:
+            TWDR0 = dato_a_enviar;
+ 2be:	80 91 00 01 	lds	r24, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
+ 2c2:	80 93 bb 00 	sts	0x00BB, r24	; 0x8000bb <__TEXT_REGION_LENGTH__+0x7f80bb>
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 2c6:	85 ec       	ldi	r24, 0xC5	; 197
+ 2c8:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 2cc:	07 c0       	rjmp	.+14     	; 0x2dc <__vector_24+0x84>
+
+        case TW_ST_DATA_NACK:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 2ce:	85 ec       	ldi	r24, 0xC5	; 197
+ 2d0:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 2d4:	03 c0       	rjmp	.+6      	; 0x2dc <__vector_24+0x84>
+
+        default:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 2d6:	85 ec       	ldi	r24, 0xC5	; 197
+ 2d8:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+    }
+}
+ 2dc:	8f 91       	pop	r24
+ 2de:	0f 90       	pop	r0
+ 2e0:	0f be       	out	0x3f, r0	; 63
+ 2e2:	0f 90       	pop	r0
+ 2e4:	1f 90       	pop	r1
+ 2e6:	18 95       	reti
+
+000002e8 <_exit>:
+ 2e8:	f8 94       	cli
+
+000002ea <__stop_program>:
+ 2ea:	ff cf       	rjmp	.-2      	; 0x2ea <__stop_program>

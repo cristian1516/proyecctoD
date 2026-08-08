@@ -1,0 +1,341 @@
+
+3.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000002  00800100  0000020e  000002a2  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         0000020e  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .bss          00000002  00800102  00800102  000002a4  2**0
+                  ALLOC
+  3 .comment      00000030  00000000  00000000  000002a4  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  000002d4  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 00000078  00000000  00000000  00000314  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   00000bb9  00000000  00000000  0000038c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 00000a2b  00000000  00000000  00000f45  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   000004b7  00000000  00000000  00001970  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  000000ac  00000000  00000000  00001e28  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    000004fa  00000000  00000000  00001ed4  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    000000b2  00000000  00000000  000023ce  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000048  00000000  00000000  00002480  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	0c 94 5a 00 	jmp	0xb4	; 0xb4 <__ctors_end>
+   4:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+   8:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+   c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  10:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  14:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  18:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  1c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  20:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  24:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  28:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  2c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  30:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  34:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  38:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  3c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  40:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  44:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  48:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  4c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  50:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  54:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  58:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  5c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  60:	0c 94 bd 00 	jmp	0x17a	; 0x17a <__vector_24>
+  64:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  68:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  6c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  70:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  74:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  78:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  7c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  80:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  84:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  88:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  8c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  90:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  94:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  98:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  9c:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  a0:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  a4:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  a8:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  ac:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+  b0:	0c 94 77 00 	jmp	0xee	; 0xee <__bad_interrupt>
+
+000000b4 <__ctors_end>:
+  b4:	11 24       	eor	r1, r1
+  b6:	1f be       	out	0x3f, r1	; 63
+  b8:	cf ef       	ldi	r28, 0xFF	; 255
+  ba:	d8 e0       	ldi	r29, 0x08	; 8
+  bc:	de bf       	out	0x3e, r29	; 62
+  be:	cd bf       	out	0x3d, r28	; 61
+
+000000c0 <__do_copy_data>:
+  c0:	11 e0       	ldi	r17, 0x01	; 1
+  c2:	a0 e0       	ldi	r26, 0x00	; 0
+  c4:	b1 e0       	ldi	r27, 0x01	; 1
+  c6:	ee e0       	ldi	r30, 0x0E	; 14
+  c8:	f2 e0       	ldi	r31, 0x02	; 2
+  ca:	02 c0       	rjmp	.+4      	; 0xd0 <__do_copy_data+0x10>
+  cc:	05 90       	lpm	r0, Z+
+  ce:	0d 92       	st	X+, r0
+  d0:	a2 30       	cpi	r26, 0x02	; 2
+  d2:	b1 07       	cpc	r27, r17
+  d4:	d9 f7       	brne	.-10     	; 0xcc <__do_copy_data+0xc>
+
+000000d6 <__do_clear_bss>:
+  d6:	21 e0       	ldi	r18, 0x01	; 1
+  d8:	a2 e0       	ldi	r26, 0x02	; 2
+  da:	b1 e0       	ldi	r27, 0x01	; 1
+  dc:	01 c0       	rjmp	.+2      	; 0xe0 <.do_clear_bss_start>
+
+000000de <.do_clear_bss_loop>:
+  de:	1d 92       	st	X+, r1
+
+000000e0 <.do_clear_bss_start>:
+  e0:	a4 30       	cpi	r26, 0x04	; 4
+  e2:	b2 07       	cpc	r27, r18
+  e4:	e1 f7       	brne	.-8      	; 0xde <.do_clear_bss_loop>
+  e6:	0e 94 79 00 	call	0xf2	; 0xf2 <main>
+  ea:	0c 94 05 01 	jmp	0x20a	; 0x20a <_exit>
+
+000000ee <__bad_interrupt>:
+  ee:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+000000f2 <main>:
+
+#define MY_ADDR  0x22   /* Direccion del esclavo 3 (servo). Debe ser distinta a la del sensor de color (0x20) */
+
+int main(void)
+{
+	SERVO_Init();
+  f2:	0e 94 a3 00 	call	0x146	; 0x146 <SERVO_Init>
+	TWI0_SlaveInit(MY_ADDR);
+  f6:	82 e2       	ldi	r24, 0x22	; 34
+  f8:	0e 94 b5 00 	call	0x16a	; 0x16a <TWI0_SlaveInit>
+
+	while (1)
+	{
+		if (nuevo_dato_flag)
+  fc:	80 91 02 01 	lds	r24, 0x0102	; 0x800102 <__data_end>
+ 100:	88 23       	and	r24, r24
+ 102:	e1 f3       	breq	.-8      	; 0xfc <main+0xa>
+		{
+			nuevo_dato_flag = 0;
+ 104:	10 92 02 01 	sts	0x0102, r1	; 0x800102 <__data_end>
+
+			if (dato_recibido == 1)
+ 108:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <dato_recibido>
+ 10c:	81 30       	cpi	r24, 0x01	; 1
+ 10e:	19 f4       	brne	.+6      	; 0x116 <main+0x24>
+			SERVO_Activar();
+ 110:	0e 94 8e 00 	call	0x11c	; 0x11c <SERVO_Activar>
+ 114:	f3 cf       	rjmp	.-26     	; 0xfc <main+0xa>
+			else
+			SERVO_Desactivar();
+ 116:	0e 94 9a 00 	call	0x134	; 0x134 <SERVO_Desactivar>
+ 11a:	f0 cf       	rjmp	.-32     	; 0xfc <main+0xa>
+
+0000011c <SERVO_Activar>:
+    SERVO_Desactivar(); // arrancar apagado
+}
+
+void SERVO_Activar(void)
+{
+    OCR1A = (uint16_t)(PULSO_ACTIVO_US * TICKS_POR_US);
+ 11c:	80 ed       	ldi	r24, 0xD0	; 208
+ 11e:	97 e0       	ldi	r25, 0x07	; 7
+ 120:	90 93 89 00 	sts	0x0089, r25	; 0x800089 <__TEXT_REGION_LENGTH__+0x7f8089>
+ 124:	80 93 88 00 	sts	0x0088, r24	; 0x800088 <__TEXT_REGION_LENGTH__+0x7f8088>
+    TCCR1A |= (1<<COM1A1); // reconectar OC1A -> PWM no invertido
+ 128:	e0 e8       	ldi	r30, 0x80	; 128
+ 12a:	f0 e0       	ldi	r31, 0x00	; 0
+ 12c:	80 81       	ld	r24, Z
+ 12e:	80 68       	ori	r24, 0x80	; 128
+ 130:	80 83       	st	Z, r24
+ 132:	08 95       	ret
+
+00000134 <SERVO_Desactivar>:
+}
+
+void SERVO_Desactivar(void)
+{
+    TCCR1A &= ~((1<<COM1A1)|(1<<COM1A0)); // desconectar OC1A del pin
+ 134:	e0 e8       	ldi	r30, 0x80	; 128
+ 136:	f0 e0       	ldi	r31, 0x00	; 0
+ 138:	80 81       	ld	r24, Z
+ 13a:	8f 73       	andi	r24, 0x3F	; 63
+ 13c:	80 83       	st	Z, r24
+    PORTB &= ~(1<<SERVO_PIN);             // dejar el pin en bajo
+ 13e:	85 b1       	in	r24, 0x05	; 5
+ 140:	8d 7f       	andi	r24, 0xFD	; 253
+ 142:	85 b9       	out	0x05, r24	; 5
+ 144:	08 95       	ret
+
+00000146 <SERVO_Init>:
+#define TICKS_POR_US     2      // 16MHz/8 = 2MHz de reloj del timer -> 2 ticks/us
+#define PULSO_ACTIVO_US  1000   // velocidad maxima en un sentido
+
+void SERVO_Init(void)
+{
+    DDRB |= (1<<SERVO_PIN);
+ 146:	84 b1       	in	r24, 0x04	; 4
+ 148:	82 60       	ori	r24, 0x02	; 2
+ 14a:	84 b9       	out	0x04, r24	; 4
+
+    // Fast PWM, TOP = ICR1 (modo 14)
+    TCCR1A = (1<<WGM11);
+ 14c:	82 e0       	ldi	r24, 0x02	; 2
+ 14e:	80 93 80 00 	sts	0x0080, r24	; 0x800080 <__TEXT_REGION_LENGTH__+0x7f8080>
+    TCCR1B = (1<<WGM13)|(1<<WGM12)|(1<<CS11); // prescaler = 8
+ 152:	8a e1       	ldi	r24, 0x1A	; 26
+ 154:	80 93 81 00 	sts	0x0081, r24	; 0x800081 <__TEXT_REGION_LENGTH__+0x7f8081>
+
+    ICR1 = 39999; // periodo de 20ms (50Hz) con reloj de timer a 2MHz
+ 158:	8f e3       	ldi	r24, 0x3F	; 63
+ 15a:	9c e9       	ldi	r25, 0x9C	; 156
+ 15c:	90 93 87 00 	sts	0x0087, r25	; 0x800087 <__TEXT_REGION_LENGTH__+0x7f8087>
+ 160:	80 93 86 00 	sts	0x0086, r24	; 0x800086 <__TEXT_REGION_LENGTH__+0x7f8086>
+
+    SERVO_Desactivar(); // arrancar apagado
+ 164:	0e 94 9a 00 	call	0x134	; 0x134 <SERVO_Desactivar>
+ 168:	08 95       	ret
+
+0000016a <TWI0_SlaveInit>:
+volatile uint8_t dato_a_enviar  = 0x55;
+volatile uint8_t nuevo_dato_flag = 0;
+
+void TWI0_SlaveInit(uint8_t direccion)
+{
+    TWAR0 = (direccion << 1); // bit0 = respuesta a general call (0 = no)
+ 16a:	88 0f       	add	r24, r24
+ 16c:	80 93 ba 00 	sts	0x00BA, r24	; 0x8000ba <__TEXT_REGION_LENGTH__+0x7f80ba>
+    TWCR0 = (1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 170:	85 e4       	ldi	r24, 0x45	; 69
+ 172:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+    sei();
+ 176:	78 94       	sei
+ 178:	08 95       	ret
+
+0000017a <__vector_24>:
+}
+
+ISR(TWI0_vect)
+{
+ 17a:	1f 92       	push	r1
+ 17c:	0f 92       	push	r0
+ 17e:	0f b6       	in	r0, 0x3f	; 63
+ 180:	0f 92       	push	r0
+ 182:	11 24       	eor	r1, r1
+ 184:	8f 93       	push	r24
+    uint8_t estado = TWSR0 & TWS_MASK;
+ 186:	80 91 b9 00 	lds	r24, 0x00B9	; 0x8000b9 <__TEXT_REGION_LENGTH__+0x7f80b9>
+ 18a:	88 7f       	andi	r24, 0xF8	; 248
+
+    switch (estado)
+ 18c:	80 3a       	cpi	r24, 0xA0	; 160
+ 18e:	e1 f0       	breq	.+56     	; 0x1c8 <__vector_24+0x4e>
+ 190:	28 f4       	brcc	.+10     	; 0x19c <__vector_24+0x22>
+ 192:	80 36       	cpi	r24, 0x60	; 96
+ 194:	51 f0       	breq	.+20     	; 0x1aa <__vector_24+0x30>
+ 196:	80 38       	cpi	r24, 0x80	; 128
+ 198:	61 f0       	breq	.+24     	; 0x1b2 <__vector_24+0x38>
+ 19a:	2e c0       	rjmp	.+92     	; 0x1f8 <__vector_24+0x7e>
+ 19c:	88 3b       	cpi	r24, 0xB8	; 184
+ 19e:	01 f1       	breq	.+64     	; 0x1e0 <__vector_24+0x66>
+ 1a0:	80 3c       	cpi	r24, 0xC0	; 192
+ 1a2:	31 f1       	breq	.+76     	; 0x1f0 <__vector_24+0x76>
+ 1a4:	88 3a       	cpi	r24, 0xA8	; 168
+ 1a6:	41 f5       	brne	.+80     	; 0x1f8 <__vector_24+0x7e>
+ 1a8:	13 c0       	rjmp	.+38     	; 0x1d0 <__vector_24+0x56>
+    {
+        case TW_SR_SLA_ACK:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 1aa:	85 ec       	ldi	r24, 0xC5	; 197
+ 1ac:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 1b0:	26 c0       	rjmp	.+76     	; 0x1fe <__vector_24+0x84>
+
+        case TW_SR_DATA_ACK:
+            dato_recibido = TWDR0;
+ 1b2:	80 91 bb 00 	lds	r24, 0x00BB	; 0x8000bb <__TEXT_REGION_LENGTH__+0x7f80bb>
+ 1b6:	80 93 03 01 	sts	0x0103, r24	; 0x800103 <dato_recibido>
+            nuevo_dato_flag = 1;
+ 1ba:	81 e0       	ldi	r24, 0x01	; 1
+ 1bc:	80 93 02 01 	sts	0x0102, r24	; 0x800102 <__data_end>
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 1c0:	85 ec       	ldi	r24, 0xC5	; 197
+ 1c2:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 1c6:	1b c0       	rjmp	.+54     	; 0x1fe <__vector_24+0x84>
+
+        case TW_SR_STOP:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 1c8:	85 ec       	ldi	r24, 0xC5	; 197
+ 1ca:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 1ce:	17 c0       	rjmp	.+46     	; 0x1fe <__vector_24+0x84>
+
+        case TW_ST_SLA_ACK:
+            TWDR0 = dato_a_enviar;
+ 1d0:	80 91 00 01 	lds	r24, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
+ 1d4:	80 93 bb 00 	sts	0x00BB, r24	; 0x8000bb <__TEXT_REGION_LENGTH__+0x7f80bb>
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 1d8:	85 ec       	ldi	r24, 0xC5	; 197
+ 1da:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 1de:	0f c0       	rjmp	.+30     	; 0x1fe <__vector_24+0x84>
+
+        case TW_ST_DATA_ACK:
+            TWDR0 = dato_a_enviar;
+ 1e0:	80 91 00 01 	lds	r24, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
+ 1e4:	80 93 bb 00 	sts	0x00BB, r24	; 0x8000bb <__TEXT_REGION_LENGTH__+0x7f80bb>
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 1e8:	85 ec       	ldi	r24, 0xC5	; 197
+ 1ea:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 1ee:	07 c0       	rjmp	.+14     	; 0x1fe <__vector_24+0x84>
+
+        case TW_ST_DATA_NACK:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 1f0:	85 ec       	ldi	r24, 0xC5	; 197
+ 1f2:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+ 1f6:	03 c0       	rjmp	.+6      	; 0x1fe <__vector_24+0x84>
+
+        default:
+            TWCR0 = (1<<TWINT_BIT)|(1<<TWEN_BIT)|(1<<TWEA_BIT)|(1<<TWIE_BIT);
+ 1f8:	85 ec       	ldi	r24, 0xC5	; 197
+ 1fa:	80 93 bc 00 	sts	0x00BC, r24	; 0x8000bc <__TEXT_REGION_LENGTH__+0x7f80bc>
+            break;
+    }
+}
+ 1fe:	8f 91       	pop	r24
+ 200:	0f 90       	pop	r0
+ 202:	0f be       	out	0x3f, r0	; 63
+ 204:	0f 90       	pop	r0
+ 206:	1f 90       	pop	r1
+ 208:	18 95       	reti
+
+0000020a <_exit>:
+ 20a:	f8 94       	cli
+
+0000020c <__stop_program>:
+ 20c:	ff cf       	rjmp	.-2      	; 0x20c <__stop_program>
